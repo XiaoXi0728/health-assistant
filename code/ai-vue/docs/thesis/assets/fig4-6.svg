@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="558" viewBox="0 0 1040 558">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f46e5"/>
+  </marker>
+  <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="520" y="26" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="16.5" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">情绪分析时序图</text>
+<rect x="40" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="110" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">对话页面</text>
+<line x1="110" y1="102" x2="110" y2="548" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="245" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="315" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">对话控制器</text>
+<line x1="315" y1="102" x2="315" y2="548" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="450" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="520" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">情绪分析服务</text>
+<line x1="520" y1="102" x2="520" y2="548" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="655" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="725" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">大模型服务</text>
+<line x1="725" y1="102" x2="725" y2="548" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="860" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="930" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">会话表</text>
+<line x1="930" y1="102" x2="930" y2="548" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="112" y1="142" x2="309" y2="142" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="212.5" y="133" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">1. GET /emotion/{sessionId}</text>
+<line x1="317" y1="182" x2="924" y2="182" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="622.5" y="173" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">2. 查询 last_emotion_analysis 字段</text>
+<line x1="928" y1="222" x2="321" y2="222" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="622.5" y="213" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">3. 返回 JSON 或空值</text>
+<line x1="313" y1="262" x2="116" y2="262" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="212.5" y="253" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">4. 返回情绪对象（空时用默认值）</text>
+<path d="M 520 294 H 552 V 310 H 520" fill="none" stroke="#4f46e5" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="560" y="302" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">5. 独立线程异步执行分析</text>
+<line x1="522" y1="342" x2="719" y2="342" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="622.5" y="333" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">6. 提交情绪分析提示词（temperature=0.2）</text>
+<line x1="723" y1="382" x2="526" y2="382" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="622.5" y="373" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">7. 返回分析文本</text>
+<path d="M 520 414 H 552 V 430 H 520" fill="none" stroke="#4f46e5" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="560" y="422" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">8. 截取 JSON、归一化、范围裁剪</text>
+<line x1="522" y1="462" x2="924" y2="462" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="725" y="453" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">9. 更新会话情绪分析字段</text>
+<line x1="518" y1="502" x2="321" y2="502" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="417.5" y="493" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">10. 分析完成信号（失败保留原值）</text>
+</svg>

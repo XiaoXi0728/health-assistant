@@ -1,0 +1,13 @@
+{
+  "name": "thesis-build",
+  "private": true,
+  "version": "1.0.0",
+  "description": "毕业论文 docx 生成脚本",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "docx": "^9.16.2"
+  }
+}

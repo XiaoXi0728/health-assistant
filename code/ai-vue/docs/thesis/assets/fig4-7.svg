@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="598" viewBox="0 0 1040 598">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f46e5"/>
+  </marker>
+  <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="520" y="26" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="16.5" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">情绪日记提交时序图</text>
+<rect x="40" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="110" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">用户</text>
+<line x1="110" y1="102" x2="110" y2="588" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="245" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="315" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">日记页面</text>
+<line x1="315" y1="102" x2="315" y2="588" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="450" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="520" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">日记控制器</text>
+<line x1="520" y1="102" x2="520" y2="588" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="655" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="725" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">日记服务</text>
+<line x1="725" y1="102" x2="725" y2="588" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="860" y="62" width="140" height="40" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="930" y="82" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="12" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">情绪日记表</text>
+<line x1="930" y1="102" x2="930" y2="588" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="112" y1="142" x2="309" y2="142" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="212.5" y="133" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">1. 选择情绪、评分并提交</text>
+<path d="M 315 174 H 347 V 190 H 315" fill="none" stroke="#4f46e5" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="355" y="182" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">2. 必填校验与取值范围校验</text>
+<line x1="317" y1="222" x2="514" y2="222" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="417.5" y="213" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">3. POST /emotion-diary（JSON）</text>
+<path d="M 520 254 H 552 V 270 H 520" fill="none" stroke="#4f46e5" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="560" y="262" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">4. 校验记录日期与心情评分</text>
+<path d="M 520 294 H 552 V 310 H 520" fill="none" stroke="#4f46e5" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="560" y="302" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">5. 解析令牌取 userId</text>
+<line x1="522" y1="342" x2="719" y2="342" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="622.5" y="333" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">6. saveDiary(userId, 各字段)</text>
+<line x1="727" y1="382" x2="924" y2="382" stroke="#4f46e5" stroke-width="1.4" marker-end="url(#arrow)" />
+<text x="827.5" y="373" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">7. insert 记录</text>
+<line x1="928" y1="422" x2="731" y2="422" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="827.5" y="413" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">8. 返回主键与记录</text>
+<line x1="723" y1="462" x2="526" y2="462" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="622.5" y="453" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">9. 日记对象</text>
+<line x1="518" y1="502" x2="321" y2="502" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="417.5" y="493" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">10. Result.ok(diary)</text>
+<line x1="313" y1="542" x2="116" y2="542" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-gray)" stroke-dasharray="5 4"/>
+<text x="212.5" y="533" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">11. 清空表单、刷新列表与趋势图</text>
+</svg>

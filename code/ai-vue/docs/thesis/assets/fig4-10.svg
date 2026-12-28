@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="506" viewBox="0 0 1000 506">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="16" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="15" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">前台界面布局原型图</text>
+<rect x="20" y="30" width="960" height="384" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+<rect x="20" y="30" width="960" height="26" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+<rect x="20" y="46" width="960" height="10" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2" />
+<circle cx="40" cy="43" r="4" fill="#cbd5e1"/><circle cx="54" cy="43" r="4" fill="#cbd5e1"/><circle cx="68" cy="43" r="4" fill="#cbd5e1"/>
+<rect x="94" y="36" width="360" height="14" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+<text x="104" y="43" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#94a3b8" text-anchor="start" dominant-baseline="middle" font-weight="normal">localhost:5173</text>
+<rect x="40" y="64" width="24" height="24" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="46" y="71" width="11" height="9" rx="2" fill="#cbd5e1" stroke="#e2e8f0" stroke-width="1.2" />
+<text x="72" y="71" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="10.5" fill="#1e293b" text-anchor="start" dominant-baseline="middle" font-weight="bold">心理健康 AI 顾问</text>
+<text x="72" y="83" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="7" fill="#94a3b8" text-anchor="start" dominant-baseline="middle" font-weight="normal">AI 陪伴 · 温柔治愈</text>
+<rect x="392" y="62" width="252" height="28" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+<text x="428" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">首页</text>
+<text x="486" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">AI 陪伴对话</text>
+<text x="556" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">心绪洞察</text>
+<text x="620" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">心理新知</text>
+<circle cx="884" cy="76" r="11" fill="#ffffff" stroke="#94a3b8"/>
+<text x="900" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#475569" text-anchor="start" dominant-baseline="middle" font-weight="normal">zt1</text>
+<text x="922" y="76" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#94a3b8" text-anchor="middle" dominant-baseline="middle" font-weight="normal">⌄</text>
+<rect x="40" y="104" width="920" height="268" rx="8" fill="#fbfbfd" stroke="#e2e8f0" stroke-width="1.2" />
+<rect x="48" y="112" width="904" height="252" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="938" y="128" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8" fill="#94a3b8" text-anchor="end" dominant-baseline="middle" font-weight="normal">背景插画 / 氛围光效占位（底层）</text>
+<rect x="432" y="126" width="136" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+<circle cx="452" cy="141" r="2.6" fill="#cbd5e1"/>
+<text x="482" y="137" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="7.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">AI · 心理健康 · 陪伴</text>
+<text x="500" y="176" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="24" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="bold">一场温柔的倾诉</text>
+<text x="500" y="210" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="24" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="bold">予心灵慰藉</text>
+<text x="500" y="240" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">当深夜辗转，焦虑漫上心头，不必一个人默默煎熬。我们静静等候，认真聆听你</text>
+<text x="500" y="256" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">的情绪，陪你走过所有心绪起伏。</text>
+<rect x="340" y="282" width="152" height="32" rx="16" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+<text x="416" y="298" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8.5" fill="#1e293b" text-anchor="middle" dominant-baseline="middle" font-weight="normal">敞开心扉，邂逅陪伴</text>
+<rect x="504" y="282" width="152" height="32" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+<text x="580" y="298" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="8.5" fill="#475569" text-anchor="middle" dominant-baseline="middle" font-weight="normal">留存心绪，疏解情绪</text>
+<line x1="40" y1="378" x2="960" y2="378" stroke="#e2e8f0" stroke-width="1"/>
+<text x="44" y="398" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="7.5" fill="#94a3b8" text-anchor="start" dominant-baseline="middle" font-weight="normal">心理健康 AI 顾问 · 2026</text>
+<text x="956" y="398" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="7.5" fill="#94a3b8" text-anchor="end" dominant-baseline="middle" font-weight="normal">陪伴每一个需要温暖的瞬间</text>
+<text x="500" y="458" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-weight="normal">说明：顶部为系统标识、胶囊式导航（首页、AI 陪伴对话、心绪洞察、心理新知）与用户下拉入口；</text>
+<text x="500" y="476" font-family="'Microsoft YaHei','SimHei',sans-serif" font-size="9.5" fill="#64748b" text-anchor="middle" dominant-baseline="middle" font-weight="normal">中部主视觉区占满一屏，承载标语、说明文案与两个主行动按钮，底部为页脚信息</text>
+</svg>
